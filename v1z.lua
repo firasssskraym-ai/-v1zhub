@@ -6,7 +6,7 @@
 
 -- // --- WHITELIST CONFIGURATION --- // --
 local whitelist = {
-    "PowerOFLukad", 
+    "eggisbeggis13", 
     "khohoi6",
     "khohoi6",
     -- ... (alle weiteren Namen aus deinem Original sind hier enthalten)
